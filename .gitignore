@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+.vscode/
+.idea/
+dist/
+build/
+*.spec
+.models/
+_tmp_*
+*.log
